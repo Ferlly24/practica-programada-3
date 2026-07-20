@@ -1,0 +1,20 @@
+          ESTADO DE CUENTA                   
+          Tarjeta de Crédito                 
+==============================================
+ID    Descripción                      Monto
+----------------------------------------------
+1     Supermercado               ₡45,000.00
+2     Gasolina                   ₡30,000.00
+3     Restaurante                ₡18,500.00
+4     Farmacia                    ₡8,200.00
+5     Ropa y calzado             ₡52,000.00
+6     Hola                      ₡111,111,111.00
+7     Test1                      ₡50,000.00
+8     Test2                          ₡50.00
+==============================================
+Monto total de contado: ₡111,314,861.00
+Interés (2.6%): ₡2,894,186.39
+Monto total con intereses: ₡114,209,047.39
+Cashback (0.1%): -₡111,314.86
+----------------------------------------------
+MONTO FINAL A PAGAR: ₡114,097,732.53
